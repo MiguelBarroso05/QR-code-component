@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- displays site properly based on user's device -->
+
+  <link rel="icon" type="image/png" sizes="32x32" href="./images/favicon-32x32.png">
+
+  <title>Frontend Mentor | QR code component</title>
+
+  <!-- Feel free to remove these styles or customise in your own stylesheet 👍 -->
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&display=swap');
+
+    :root {
+      --slate-900: #1F314F;
+      --slate-500: #68778D;
+      --slate-300: #D5E1EF;
+    }
+
+    body {
+      background-color: var(--slate-300);
+      height: 100dvh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      flex-wrap: wrap;
+      font-family: "Outfit", sans-serif;
+      ;
+    }
+
+    .card {
+      background-color: white;
+      padding: 16px 16px 40px 16px;
+      height: fit-content;
+      border-radius: 20px;
+    }
+
+    .content-wrapper {
+      max-width: 288px;
+    }
+    .content-wrapper img{
+      border-radius: 10px;
+    }
+
+    .text-container {
+      padding: 0 16px;
+    }
+
+    .card-title {
+      color: var(--slate-900);
+      text-align: center;
+      font-weight: 700;
+      font-size: 22px;
+    }
+
+    .card-text {
+      font-size: 15px;
+      font-weight: 400;
+      text-align: center;
+      color: var(--slate-500);
+      margin-bottom: 0;
+    }
+  </style>
+</head>
+
+<body>
+  <div class="card">
+    <div class="content-wrapper">
+      <img src="./images/image-qr-code.png" alt="qr-code" width="288" height="288">
+      <div class="text-container">
+        <h2 class="card-title">
+          Improve your front-end skills by building projects
+        </h2>
+        <p class="card-text">
+          Scan the QR code to visit Frontend Mentor and take your coding skills to the next level
+        </p>
+      </div>
+    </div>
+  </div>
+</body>
+
+</html>
